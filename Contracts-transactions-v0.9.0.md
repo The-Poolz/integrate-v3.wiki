@@ -37,7 +37,7 @@
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xf483073929200ad68aa705359ecdaed9deaad542674ea4749e46322dcae148e3)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xf53eef6c437f26e1016741bfff131e9257ece4324f1da6f55d879100db2973fd)
 * **Split** pool with ratio: [BSC testnet transaction]
-* (old)**Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
+* **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x192bcd6ca2890b756c437a5c87327bf219a8b20a5e61e28af6ff5cef99071cf9)
 * **Refund** (`safeTransferFrom` to `RefundProvider`): [BSC testnet transaction]
 
 ## Collateral
