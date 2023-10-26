@@ -2,7 +2,7 @@
 * Address: `0xe8bdd7C33eA8783176Fd0C8Df7B255cF64fEEFda`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x8348dfd28919af086042dc530bc7e1c4722e18af2006ab93103f94b0936ab94d)
 * setTrustee: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x6e40e28401d05aa6f921a2c21c93fa5477d21ae3ebf1e1f948be5630ba0a0eaa)
-* Create New **Vault**: [BSC testnet transaction]()
+* Create New **Vault**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x47eee365ac150bfd271beecce669049ca79bed68040716ce6bf1907ba3ae8452)
 
 ## LockDealNFT
 * Address: `0x522B12eB0a9807b6d13717089124ce9420d495AC`
