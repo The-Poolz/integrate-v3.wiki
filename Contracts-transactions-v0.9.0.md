@@ -17,6 +17,7 @@
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc64e10689c20a2a6cd6a638d7400549028dcf44fb55863c7adf3e3ba44beb2bb)
 * **Split** pool with ratio (`safeTransferFrom`): [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction]
 
 ## LockDealProvider
 * Address: `0x39f5487929e68CC0242905d1f6e97d0C0992cb77`
@@ -24,6 +25,7 @@
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xe5230f83e4438673c50c6e173e6782a95e612bedfcc3a60cf500994e34eb4847)
 * **Split** pool with ratio(`safeTransferFrom`): [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction]
 
 ## TimedProvider
 * Address: `0x3D0Ca2259046D6660937864b67287269268D2b61`
@@ -31,6 +33,7 @@
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xed5383d15039c1a3b542f768a98abf3afe741a293038dfa598d19b38eed7d89e)
 * **Split** pool with ratio (`safeTransferFrom`): [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction]
 
 ## RefundProvider
 * Address: `0x9a3188e32Bda4C47491186b7DBd412854A8e3921`
@@ -39,12 +42,15 @@
 * **Split** pool with ratio: [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x192bcd6ca2890b756c437a5c87327bf219a8b20a5e61e28af6ff5cef99071cf9)
 * **Refund** (`safeTransferFrom` to `RefundProvider`): [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction]
 
 ## Collateral
 * Address: `0xE63De121ca8Fc1C540DBCd432d1c9D3A5cDEB94A`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc13a1c6b0a4f35bbad782706e3f66d383876b9aa0eb5c3195278702e4d420c82)
 * **Split** pool with ratio(safeTransferFrom): [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`): [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction]
+
 
 ## SimpleBuilder
 * Address: `0x4338C2706052930C065CD7fe396f4E70494Cf7B3`
