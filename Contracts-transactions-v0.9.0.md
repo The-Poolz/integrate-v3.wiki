@@ -54,3 +54,4 @@
 ## SimpleRefundBuilder
 * Address: `0x9c39a03459522185a1598D4ad2a9cCCCB0F5Ff8f`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x1514308c41d412cfbca9eece0bdbf61142808df0287e8a7c5ee18b64ee4f77cf)
+* Build **Mass Refund** Pools: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc997126c7f59d7750e07447de84b612fe40c81e5390281d35f51a20ada1f72bf) 
