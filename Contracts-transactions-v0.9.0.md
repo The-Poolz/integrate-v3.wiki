@@ -17,7 +17,7 @@
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc64e10689c20a2a6cd6a638d7400549028dcf44fb55863c7adf3e3ba44beb2bb)
 * **Split** pool with ratio (`safeTransferFrom`): [BSC testnet transaction]
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
-* NFT `transfer`: [BSC testnet transaction]
+* NFT `transfer`: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfef9b0185e11051cff3c4971b79aac7beadb84bc5ba2ea8a35590969f37fd2d5)
 
 ## LockDealProvider
 * Address: `0x39f5487929e68CC0242905d1f6e97d0C0992cb77`
