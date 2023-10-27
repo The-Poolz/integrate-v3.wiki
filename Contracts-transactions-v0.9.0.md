@@ -49,6 +49,7 @@
 ## SimpleBuilder
 * Address: `0x4338C2706052930C065CD7fe396f4E70494Cf7B3`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xdca4dd14270a60ad98e4b2bd03feb8fee8916166461cbfa1fc8c71ad92779d9d)
+* Build **Mass** Pools: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x4bd31ea126dc261087cc96a258ceef2ce38651f97291da4be13f80adf37113ff) 
 
 ## SimpleRefundBuilder
 * Address: `0x9c39a03459522185a1598D4ad2a9cCCCB0F5Ff8f`
