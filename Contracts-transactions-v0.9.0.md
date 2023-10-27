@@ -15,7 +15,7 @@
 * Address: `0x5b007F06CB9708A1E419Fe936aE826C4eba21a8d`
 * Contract **creation**:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0x08764aee799bc63938264e17a1b3e24b58131789978a12ead15f61b1719de7d6)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc64e10689c20a2a6cd6a638d7400549028dcf44fb55863c7adf3e3ba44beb2bb)
-* **Split** pool with ratio (`safeTransferFrom`): [BSC testnet transaction]
+* **Split** pool with ratio (`safeTransferFrom`): [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfd883ed9d3f611e6f1545c79622574ab870f8c485d3fde9ff2edb97dac4d97fa)
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction]
 * NFT `transfer`: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfef9b0185e11051cff3c4971b79aac7beadb84bc5ba2ea8a35590969f37fd2d5)
 
